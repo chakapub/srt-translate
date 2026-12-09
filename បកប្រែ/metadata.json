@@ -1,0 +1,6 @@
+{
+  "name": "SRT Subtitle Translator",
+  "description": "A high-capacity, professional SRT subtitle translator for English and Khmer. Features multiple translation styles optimized for movie recaps, lip-sync, and rich emotional adaptation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
